@@ -81,3 +81,4 @@ print(f"\n预测结果：{predicted_label}，真实标签：{true_label}")
 plt.imshow(x_test[0].reshape(28, 28), cmap='gray')
 plt.title(f'Predicted: {predicted_label}, True: {true_label}')
 plt.show()
+#test git
